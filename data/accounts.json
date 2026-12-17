@@ -1,0 +1,20 @@
+[
+    {
+        "account_id": "ACC102",
+        "name": "gajendra",
+        "account_type": "CurrentAccount",
+        "balance": "25000.0"
+    },
+    {
+        "account_id": "ACC103",
+        "name": "meghna",
+        "account_type": "SavingsAccount",
+        "balance": "20000"
+    },
+    {
+        "account_id": "ACC-1BA8B9",
+        "name": "mukul jangid",
+        "account_type": "CurrentAccount",
+        "balance": "10000.0"
+    }
+]

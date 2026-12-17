@@ -1,0 +1,51 @@
+[
+    {
+        "transaction_id": "TXN001",
+        "account_id": "ACC102",
+        "transaction_type": "Deposit",
+        "amount": "5000",
+        "time": "14-12-2026 10:49 PM"
+    },
+    {
+        "transaction_id": "TXN002",
+        "account_id": "ACC101",
+        "transaction_type": "Withdraw",
+        "amount": "20000",
+        "time": "14-12-2026 10:49 PM"
+    },
+    {
+        "transaction_id": "TXN-20CA7B",
+        "account_id": "ACC101",
+        "transaction_type": "Deposit",
+        "amount": "2000",
+        "time": "14-12-2026 10:55 PM"
+    },
+    {
+        "transaction_id": "TXN-A7FA49",
+        "account_id": "ACC-F9952C",
+        "transaction_type": "Deposit",
+        "amount": "500.75",
+        "time": "14-12-2026 11:34 PM"
+    },
+    {
+        "transaction_id": "TXN-62469B",
+        "account_id": "ACC-1BA8B9",
+        "transaction_type": "Deposit",
+        "amount": "10000.0",
+        "time": "16-12-2026 10:39 PM"
+    },
+    {
+        "transaction_id": "TXN-BDF0D5",
+        "account_id": "ACC102",
+        "transaction_type": "Deposit",
+        "amount": "10000.0",
+        "time": "16-12-2026 10:41 PM"
+    },
+    {
+        "transaction_id": "TXN-9229D9",
+        "account_id": "ACC-1BA8B9",
+        "transaction_type": "Withdraw",
+        "amount": "20000.0",
+        "time": "16-12-2026 10:57 PM"
+    }
+]
