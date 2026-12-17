@@ -170,17 +170,17 @@ The test suite includes 32 tests covering:
 ### Dashboard
 Displays an overview of the banking system, including total accounts, deposits, transactions and account details.
 
-![Dashboard](screenshots\bank_dashboard.png)
+![Dashboard](practical_python\oop_banking_system\screenshots\bank_dashboard.png)
 
 ### Create Account
 Allows users to create a new Savings or Current Account by entering their details.
 
-![Create Account](screenshots\create_accounts.png)
+![Create Account](practical_python\oop_banking_system\screenshots\bank_dashboard.png)
 
 ### Transaction History
 Allows users to search for an account and view its transaction history.
 
-![Transaction History](screenshots\transactions_history.png)
+![Transaction History](practical_python\oop_banking_system\screenshots\bank_dashboard.png)
 
 ## 🔮 Future Improvements
 
